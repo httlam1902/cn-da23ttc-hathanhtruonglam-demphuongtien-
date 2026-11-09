@@ -1,0 +1,33 @@
+# Môi trường Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Video và dữ liệu chạy thử
+videos/
+uploads/
+previews/
+configs/
+results/
+runs/
+temp/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Trọng số mô hình
+*.pt
+*.onnx
+*.engine
+
+# Cấu hình riêng và nhật ký
+.env
+.env.*
+!.env.example
+*.log
+
+# Tệp hệ thống
+Thumbs.db
+.DS_Store
